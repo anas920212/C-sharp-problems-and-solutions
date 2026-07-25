@@ -1,0 +1,10 @@
+﻿[*.cs]
+
+# IDE0061: Use block body for local functions
+csharp_style_expression_bodied_local_functions = true
+
+# IDE0011: Add braces
+csharp_prefer_braces = true
+
+# IDE0011: Add braces
+dotnet_diagnostic.IDE0011.severity = warning
